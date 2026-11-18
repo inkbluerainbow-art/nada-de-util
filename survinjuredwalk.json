@@ -1,0 +1,1085 @@
+{
+  "name": "survinjuredwalk",
+  "loop": true,
+  "priority": "Enum.AnimationPriority.Action",
+  "keyframes": [
+    {
+      "time": 0,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.03792, "y":-0.34986, "z":-0.40135,
+                "r00":0.95059, "r01":-0.30702, "r02":0.04611,
+                "r10":0.29677, "r11":0.855, "r12":-0.42533,
+                "r20":0.09116, "r21":0.418, "r22":0.90386
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.47461, "y":0.45902, "z":-0.00873,
+                    "r00":0.82406, "r01":0.54745, "r02":-0.14569,
+                    "r10":-0.5565, "r11":0.8304, "r12":-0.02733,
+                    "r20":0.10601, "r21":0.1036, "r22":0.98895
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.43394, "y":-0.14359, "z":-0.76491,
+                    "r00":0.0211, "r01":-0.16247, "r02":0.98649,
+                    "r10":0.99773, "r11":-0.05976, "r12":-0.03118,
+                    "r20":0.06402, "r21":0.9849, "r22":0.16084
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.99381, "r01":0.06599, "r02":0.08939,
+                    "r10":-0.08892, "r11":0.95481, "r12":0.28362,
+                    "r20":-0.06664, "r21":-0.28981, "r22":0.95476
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.01144, "y":-0.32468, "z":-0.27996,
+                    "r00":0.36789, "r01":0.57028, "r02":-0.73446,
+                    "r10":-0.38697, "r11":0.8121, "r12":0.43674,
+                    "r20":0.84552, "r21":0.12354, "r22":0.51945
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.09179, "y":0.00028, "z":0.01965,
+                    "r00":0.90561, "r01":0.29082, "r02":-0.3087,
+                    "r10":-0.32206, "r11":0.94515, "r12":-0.05438,
+                    "r20":0.27595, "r21":0.14867, "r22":0.9496
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.0833333358168602,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.05445, "y":-0.36838, "z":-0.48553,
+                "r00":0.9417, "r01":-0.32987, "r02":0.06619,
+                "r10":0.32347, "r11":0.83355, "r12":-0.44785,
+                "r20":0.09256, "r21":0.44315, "r22":0.89166
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.50667, "y":0.58904, "z":-0.0332,
+                    "r00":0.8252, "r01":0.53868, "r02":-0.16991,
+                    "r10":-0.54761, "r11":0.83671, "r12":-0.00692,
+                    "r20":0.13843, "r21":0.09876, "r22":0.98544
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.42012, "y":-0.14467, "z":-0.76098,
+                    "r00":0.01052, "r01":-0.18665, "r02":0.98237,
+                    "r10":0.99757, "r11":-0.06574, "r12":-0.02317,
+                    "r20":0.06891, "r21":0.98022, "r22":0.1855
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.98773, "r01":0.11867, "r02":0.10149,
+                    "r10":-0.14225, "r11":0.9519, "r12":0.27139,
+                    "r20":-0.0644, "r21":-0.2825, "r22":0.9571
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.02238, "y":-0.32414, "z":-0.27596,
+                    "r00":0.34676, "r01":0.57369, "r02":-0.74205,
+                    "r10":-0.38643, "r11":0.80825, "r12":0.4443,
+                    "r20":0.85465, "r21":0.13268, "r22":0.50196
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.03315, "y":0.12691, "z":0.04178,
+                    "r00":0.89796, "r01":0.26958, "r02":-0.34785,
+                    "r10":-0.30547, "r11":0.9508, "r12":-0.05172,
+                    "r20":0.31679, "r21":0.1527, "r22":0.93612
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.1666666716337204,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.04888, "y":-0.41582, "z":-0.48768,
+                "r00":0.93947, "r01":-0.33744, "r02":0.05943,
+                "r10":0.31981, "r11":0.80136, "r12":-0.50552,
+                "r20":0.12296, "r21":0.49392, "r22":0.86077
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.54206, "y":0.60648, "z":-0.03626,
+                    "r00":0.83696, "r01":0.51882, "r02":-0.17416,
+                    "r10":-0.52985, "r11":0.84784, "r12":-0.02059,
+                    "r20":0.13697, "r21":0.10951, "r22":0.9845
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.38775, "y":-0.14721, "z":-0.75186,
+                    "r00":-0.01478, "r01":-0.24271, "r02":0.96999,
+                    "r10":0.99674, "r11":-0.08053, "r12":-0.00496,
+                    "r20":0.07932, "r21":0.96675, "r22":0.24311
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.97423, "r01":0.16797, "r02":0.15053,
+                    "r10":-0.20233, "r11":0.94577, "r12":0.25412,
+                    "r20":-0.09968, "r21":-0.27803, "r22":0.95539
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.04874, "y":-0.32284, "z":-0.26633,
+                    "r00":0.29507, "r01":0.58097, "r02":-0.75856,
+                    "r10":-0.38433, "r11":0.79902, "r12":0.46246,
+                    "r20":0.87477, "r21":0.15508, "r22":0.45905
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.11082, "y":0.39735, "z":0.10031,
+                    "r00":0.91219, "r01":0.1391, "r02":-0.38545,
+                    "r10":-0.15628, "r11":0.98762, "r12":-0.01343,
+                    "r20":0.37881, "r21":0.07249, "r22":0.92263
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.25,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.02213, "y":-0.46015, "z":-0.42491,
+                "r00":0.94815, "r01":-0.31669, "r02":0.0269,
+                "r10":0.27683, "r11":0.78129, "r12":-0.55942,
+                "r20":0.15614, "r21":0.53786, "r22":0.82845
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.47091, "y":0.41388, "z":0.01173,
+                    "r00":0.90459, "r01":0.41576, "r02":-0.0941,
+                    "r10":-0.42385, "r11":0.90077, "r12":-0.09472,
+                    "r20":0.04538, "r21":0.12556, "r22":0.99105
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.35045, "y":-0.15019, "z":-0.74145,
+                    "r00":-0.04468, "r01":-0.30595, "r02":0.951,
+                    "r10":0.99499, "r11":-0.09886, "r12":0.01494,
+                    "r20":0.08945, "r21":0.9469, "r22":0.30883
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.96963, "r01":0.15579, "r02":0.18851,
+                    "r10":-0.20329, "r11":0.94196, "r12":0.26719,
+                    "r20":-0.13594, "r21":-0.2974, "r22":0.94503
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.08084, "y":-0.32127, "z":-0.2546,
+                    "r00":0.23099, "r01":0.58802, "r02":-0.77516,
+                    "r10":-0.38025, "r11":0.7879, "r12":0.48437,
+                    "r20":0.89557, "r21":0.18287, "r22":0.4056
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.23889, "y":0.73767, "z":0.12931,
+                    "r00":0.91399, "r01":-0.1299, "r02":-0.38439,
+                    "r10":0.15031, "r11":0.98836, "r12":0.0234,
+                    "r20":0.37687, "r21":-0.07917, "r22":0.92288
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.3333333432674408,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.03041, "y":-0.46289, "z":-0.40434,
+                "r00":0.95394, "r01":-0.29772, "r02":0.03697,
+                "r10":0.26607, "r11":0.78264, "r12":-0.56274,
+                "r20":0.13861, "r21":0.54665, "r22":0.82581
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.26658, "y":0.20895, "z":0.03379,
+                    "r00":0.95501, "r01":0.29542, "r02":0.02613,
+                    "r10":-0.29144, "r11":0.95116, "r12":-0.10179,
+                    "r20":-0.05493, "r21":0.0896, "r22":0.99446
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.32178, "y":-0.1525, "z":-0.73353,
+                    "r00":-0.06809, "r01":-0.35329, "r02":0.93303,
+                    "r10":0.99307, "r11":-0.11382, "r12":0.02937,
+                    "r20":0.09582, "r21":0.92856, "r22":0.35859
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.98095, "r01":0.12424, "r02":0.14935,
+                    "r10":-0.16325, "r11":0.94391, "r12":0.28701,
+                    "r20":-0.10532, "r21":-0.30592, "r22":0.94621
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.10891, "y":-0.31989, "z":-0.24436,
+                    "r00":0.17426, "r01":0.59252, "r02":-0.78648,
+                    "r10":-0.37536, "r11":0.77836, "r12":0.50324,
+                    "r20":0.91035, "r21":0.20752, "r22":0.35805
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.15149, "y":0.73614, "z":0.12826,
+                    "r00":0.7796, "r01":-0.5109, "r02":-0.36223,
+                    "r10":0.544, "r11":0.83899, "r12":-0.01253,
+                    "r20":0.31031, "r21":-0.18729, "r22":0.932
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.4166666567325592,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.05296, "y":-0.43854, "z":-0.45095,
+                "r00":0.95215, "r01":-0.29877, "r02":0.06439,
+                "r10":0.2859, "r11":0.79625, "r12":-0.53314,
+                "r20":0.10802, "r21":0.52604, "r22":0.84357
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.21161, "y":0.20725, "z":0.03985,
+                    "r00":0.98176, "r01":0.16693, "r02":0.09099,
+                    "r10":-0.16237, "r11":0.98517, "r12":-0.05548,
+                    "r20":-0.0989, "r21":0.03969, "r22":0.99431
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.31466, "y":-0.15308, "z":-0.73158,
+                    "r00":-0.07394, "r01":-0.36484, "r02":0.92813,
+                    "r10":0.99251, "r11":-0.11764, "r12":0.03282,
+                    "r20":0.09721, "r21":0.92361, "r22":0.37081
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.98827, "r01":0.11402, "r02":0.10157,
+                    "r10":-0.13786, "r11":0.95224, "r12":0.27244,
+                    "r20":-0.06565, "r21":-0.28325, "r22":0.9568
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.1231, "y":-0.31919, "z":-0.23918,
+                    "r00":0.14543, "r01":0.59421, "r02":-0.79105,
+                    "r10":-0.37242, "r11":0.77362, "r12":0.51265,
+                    "r20":0.9166, "r21":0.22005, "r22":0.33381
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.23341, "y":0.53419, "z":0.21905,
+                    "r00":0.69187, "r01":-0.63134, "r02":-0.35032,
+                    "r10":0.65301, "r11":0.75416, "r12":-0.06945,
+                    "r20":0.30804, "r21":-0.18071, "r22":0.93405
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.5,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.05389, "y":-0.41883, "z":-0.51098,
+                "r00":0.94615, "r01":-0.31702, "r02":0.06552,
+                "r10":0.30493, "r11":0.80484, "r12":-0.50917,
+                "r20":0.10868, "r21":0.50174, "r22":0.85817
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.34443, "y":0.32202, "z":-0.02273,
+                    "r00":0.99615, "r01":0.08652, "r02":0.01416,
+                    "r10":-0.08664, "r11":0.99621, "r12":0.00757,
+                    "r20":-0.01345, "r21":-0.00876, "r22":0.99987
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.33083, "y":-0.15177, "z":-0.73603,
+                    "r00":-0.06067, "r01":-0.33849, "r02":0.93901,
+                    "r10":0.99373, "r11":-0.10902, "r12":0.0249,
+                    "r20":0.09394, "r21":0.93463, "r22":0.34298
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.98599, "r01":0.12491, "r02":0.11059,
+                    "r10":-0.14792, "r11":0.9611, "r12":0.23324,
+                    "r20":-0.07715, "r21":-0.24633, "r22":0.96611
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.11462, "y":-0.3196, "z":-0.24227,
+                    "r00":0.16265, "r01":0.59325, "r02":-0.78841,
+                    "r10":-0.37421, "r11":0.77645, "r12":0.50705,
+                    "r20":0.91297, "r21":0.21256, "r22":0.3483
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.19693, "y":0.59164, "z":0.21353,
+                    "r00":0.77527, "r01":-0.51456, "r02":-0.36632,
+                    "r10":0.53075, "r11":0.84512, "r12":-0.06386,
+                    "r20":0.34244, "r21":-0.14492, "r22":0.9283
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.5833333134651184,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.04125, "y":-0.39915, "z":-0.48227,
+                "r00":0.94879, "r01":-0.31189, "r02":0.05015,
+                "r10":0.2961, "r11":0.82271, "r12":-0.48525,
+                "r20":0.11008, "r21":0.47525, "r22":0.87294
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.43557, "y":0.42692, "z":-0.05305,
+                    "r00":0.99964, "r01":0.02479, "r02":0.01073,
+                    "r10":-0.02517, "r11":0.99902, "r12":0.0364,
+                    "r20":-0.00981, "r21":-0.03666, "r22":0.99928
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.36083, "y":-0.14935, "z":-0.74434,
+                    "r00":-0.03629, "r01":-0.28852, "r02":0.95679,
+                    "r10":0.99556, "r11":-0.09363, "r12":0.00952,
+                    "r20":0.08683, "r21":0.95289, "r22":0.29063
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.98805, "r01":0.1044, "r02":0.11343,
+                    "r10":-0.12715, "r11":0.96794, "r12":0.2166,
+                    "r20":-0.08718, "r21":-0.22844, "r22":0.96965
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.0873, "y":-0.32095, "z":-0.25224,
+                    "r00":0.21797, "r01":0.58919, "r02":-0.77804,
+                    "r10":-0.37924, "r11":0.78569, "r12":0.48874,
+                    "r20":0.89926, "r21":0.18853, "r22":0.3947
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.09808, "y":0.48573, "z":0.14901,
+                    "r00":0.89167, "r01":-0.28462, "r02":-0.35203,
+                    "r10":0.28827, "r11":0.95657, "r12":-0.04322,
+                    "r20":0.34904, "r21":-0.06294, "r22":0.93499
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.6666666865348816,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.0394, "y":-0.37666, "z":-0.37577,
+                "r00":0.94705, "r01":-0.3175, "r02":0.0479,
+                "r10":0.30332, "r11":0.83565, "r12":-0.45791,
+                "r20":0.10536, "r21":0.44819, "r22":0.88771
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.42338, "y":0.49527, "z":-0.1187,
+                    "r00":0.98216, "r01":0.18649, "r02":-0.02396,
+                    "r10":-0.18514, "r11":0.98145, "r12":0.0498,
+                    "r20":0.0328, "r21":-0.04447, "r22":0.99847
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.39472, "y":-0.14666, "z":-0.75381,
+                    "r00":-0.00927, "r01":-0.23071, "r02":0.97298,
+                    "r10":0.99697, "r11":-0.07725, "r12":-0.00882,
+                    "r20":0.0772, "r21":0.96995, "r22":0.23073
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.99291, "r01":0.08833, "r02":0.07954,
+                    "r10":-0.10543, "r11":0.96347, "r12":0.24619,
+                    "r20":-0.05489, "r21":-0.25283, "r22":0.96595
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.05305, "y":-0.32263, "z":-0.26476,
+                    "r00":0.28653, "r01":0.58203, "r02":-0.76101,
+                    "r10":-0.38388, "r11":0.79751, "r12":0.46541,
+                    "r20":0.8778, "r21":0.15878, "r22":0.45194
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.17073, "y":0.23863, "z":0.15194,
+                    "r00":0.938, "r01":0.05469, "r02":-0.34229,
+                    "r10":-0.07387, "r11":0.99633, "r12":-0.04325,
+                    "r20":0.33867, "r21":0.06585, "r22":0.9386
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.75,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.04811, "y":-0.35634, "z":-0.34707,
+                "r00":0.94223, "r01":-0.32983, "r02":0.05849,
+                "r10":0.32162, "r11":0.84196, "r12":-0.43321,
+                "r20":0.09363, "r21":0.42699, "r22":0.89939
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.46258, "y":0.49553, "z":-0.11216,
+                    "r00":0.89271, "r01":0.43539, "r02":-0.11623,
+                    "r10":-0.43495, "r11":0.89994, "r12":0.03048,
+                    "r20":0.11787, "r21":0.02334, "r22":0.99275
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.42245, "y":-0.14448, "z":-0.76165,
+                    "r00":0.01232, "r01":-0.18257, "r02":0.98312,
+                    "r10":0.9976, "r11":-0.06472, "r12":-0.02452,
+                    "r20":0.0681, "r21":0.98106, "r22":0.18134
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.99269, "r01":0.09407, "r02":0.07564,
+                    "r10":-0.11141, "r11":0.95523, "r12":0.2741,
+                    "r20":-0.04647, "r21":-0.28052, "r22":0.95872
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.02381, "y":-0.32407, "z":-0.27544,
+                    "r00":0.34397, "r01":0.57412, "r02":-0.74301,
+                    "r10":-0.38634, "r11":0.80775, "r12":0.44529,
+                    "r20":0.85582, "r21":0.13389, "r22":0.49965
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.01414, "y":0.01541, "z":0.06729,
+                    "r00":0.91582, "r01":0.2179, "r02":-0.33735,
+                    "r10":-0.25352, "r11":0.96516, "r12":-0.06483,
+                    "r20":0.31147, "r21":0.1449, "r22":0.93915
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.8166666626930237,
+      "poses": [
+        {
+          "name": "HumanoidRootPart",
+          "weight": 0,
+          "easing_style": "Enum.PoseEasingStyle.Linear",
+          "easing_direction": "Enum.PoseEasingDirection.In",
+          "cframe": {
+            "x":0, "y":0, "z":0,
+            "r00":1, "r01":0, "r02":0,
+            "r10":0, "r11":1, "r12":0,
+            "r20":0, "r21":0, "r22":1
+          },
+          "sub_poses": [
+            {
+              "name": "Torso",
+              "weight": 1,
+              "easing_style": "Enum.PoseEasingStyle.Linear",
+              "easing_direction": "Enum.PoseEasingDirection.In",
+              "cframe": {
+                "x":0.03852, "y":-0.35003, "z":-0.39777,
+                "r00":0.95014, "r01":-0.30828, "r02":0.04683,
+                "r10":0.29819, "r11":0.8544, "r12":-0.42554,
+                "r20":0.09118, "r21":0.41828, "r22":0.90373
+              },
+              "sub_poses": [
+                {
+                  "name": "Left Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.47446, "y":0.45986, "z":-0.0135,
+                    "r00":0.82646, "r01":0.544, "r02":-0.14504,
+                    "r10":-0.55266, "r11":0.83304, "r12":-0.02467,
+                    "r20":0.10741, "r21":0.10055, "r22":0.98912
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0.43358, "y":-0.14362, "z":-0.76481,
+                    "r00":0.02082, "r01":-0.1631, "r02":0.98639,
+                    "r10":0.99772, "r11":-0.05992, "r12":-0.03097,
+                    "r20":0.06415, "r21":0.98479, "r22":0.16148
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Head",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":0, "y":0, "z":0.01666,
+                    "r00":0.99377, "r01":0.06749, "r02":0.08873,
+                    "r10":-0.09014, "r11":0.95478, "r12":0.28333,
+                    "r20":-0.0656, "r21":-0.28957, "r22":0.95491
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Left Arm",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.01183, "y":-0.32466, "z":-0.27981,
+                    "r00":0.36714, "r01":0.57041, "r02":-0.73474,
+                    "r10":-0.38695, "r11":0.81197, "r12":0.43701,
+                    "r20":0.84586, "r21":0.12386, "r22":0.51883
+                  },
+                  "sub_poses": []
+                },
+                {
+                  "name": "Right Leg",
+                  "weight": 1,
+                  "easing_style": "Enum.PoseEasingStyle.Linear",
+                  "easing_direction": "Enum.PoseEasingDirection.In",
+                  "cframe": {
+                    "x":-0.09237, "y":-0.00017, "z":0.02025,
+                    "r00":0.90643, "r01":0.28671, "r02":-0.31012,
+                    "r10":-0.31821, "r11":0.94642, "r12":-0.0551,
+                    "r20":0.27771, "r21":0.14863, "r22":0.9491
+                  },
+                  "sub_poses": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
